@@ -11,7 +11,7 @@ R data visualization and GIS workflows. Turning ecological and environmental dat
 
 ## Projects
 
-- [viz_gis](https://github.com/NorthViz/viz_gis): examples and templates for R visualization and GIS
+- [pre_fore_map](https://github.com/NorthViz/pre_fore_map): precipitation forecast maps from NOAA GFS data, drawn in R over a DEM hillshade basemap
 - [Personal site](https://northviz.github.io): posts and learning notes
 
 ## Tools
