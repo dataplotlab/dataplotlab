@@ -1,4 +1,4 @@
-# dataplotlab
+# NorthViz
 
 R data visualization and GIS workflows. Turning ecological and environmental data into figures that are readable, reproducible, and ready to publish.
 
