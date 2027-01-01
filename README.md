@@ -11,8 +11,8 @@ R data visualization and GIS workflows. Turning ecological and environmental dat
 
 ## Projects
 
-- [viz_gis](https://github.com/dataplotlab/viz_gis): examples and templates for R visualization and GIS
-- [Personal site](https://dataplotlab.github.io): posts and learning notes
+- [viz_gis](https://github.com/NorthViz/viz_gis): examples and templates for R visualization and GIS
+- [Personal site](https://northviz.github.io): posts and learning notes
 
 ## Tools
 
